@@ -10,7 +10,7 @@ Deploy in one click, then make it yours. The button makes your own copy of this 
 
 - **One-click deploy** — your own copy of this starter, live on Xenkloud.
 - **Git-push deploys** — push to your copy and the new version goes live.
-- **A bill that cannot surprise you** — flat CAD pricing with a hard cap; going over an allowance never adds a charge.
+- **A bill that cannot surprise you** — a hard cap on every plan; going over an allowance never adds a charge.
 
 One file per endpoint on XK Functions.
 
@@ -38,7 +38,7 @@ Start on the free plan. Paid plans and what each includes are on [xenkloud.com](
 
 ## More starters
 
-Browse every starter in the [Xenkloud template gallery](https://github.com/XenKloud) — sites, APIs, scheduled jobs, forms and agency client sites.
+Browse every starter in the [Xenkloud template gallery](https://github.com/XenKloud) — sites, APIs, Python apps, scheduled jobs, forms and agency client sites.
 
 ## Docs and support
 
